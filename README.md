@@ -1,6 +1,6 @@
 # SuperMiguel
 
-Jogo 3D de corrida e plataforma, com 5 mundos, 20 fases e 5 chefões.
+Jogo 3D de corrida e plataforma, com 8 mundos, 32 fases e um chefão em cada um.
 
 Para instalar no celular, abra o endereço do jogo no navegador e escolha "Adicionar à tela de início". Depois da primeira vez, ele abre sem internet.
 

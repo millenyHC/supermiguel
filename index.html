@@ -78,6 +78,7 @@ button:focus-visible{outline:4px solid #fff;outline-offset:2px}
 .gg{display:flex;justify-content:center;gap:10px;margin:2px 0 16px}.gg svg{width:76px}
 @media(orientation:landscape) and (max-height:560px){.nd{zoom:.62}.eu{zoom:.62}.nd.bs{zoom:.6}#mp{max-width:none;margin:0 12%}}
 @media (prefers-reduced-motion:reduce){#hint i,.nd,.eu{animation:none!important}}
+.w.sp{background:linear-gradient(120deg,#6b3fd1,#ff5fa8)}.w .q{position:absolute;right:40px;top:14px;font-size:96px;color:#fff}
 /* celulares com recorte na tela */
 #hud{top:env(safe-area-inset-top)}#top{top:calc(10px + env(safe-area-inset-top))}#mv{top:calc(14px + env(safe-area-inset-top))}#mt{top:calc(8px + env(safe-area-inset-top))}
 #title .in{padding-top:calc(6vh + env(safe-area-inset-top))}#worlds .in{padding-top:calc(18px + env(safe-area-inset-top))}
@@ -93,6 +94,6 @@ button:focus-visible{outline:4px solid #fff;outline-offset:2px}
 <div class="scr" id="mapa"><button id="mv" aria-label="Voltar"><svg viewBox="0 0 24 24" width="30"><path fill="#0a1f5c" d="M15 3v18L4 12z"/></svg></button><span id="mt" class="lil"></span><div id="mp"></div></div>
 <div class="scr" id="pop"><div class="box" id="box"></div></div>
 <div id="load">Carregando…</div>
-<script src="three.min.js"></script><script src="modelos.js"></script><script src="jogo.js"></script>
-<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js"))</script>
+<script src="three.min.js"></script><script src="modelos.js"></script><script src="jogo.js"></script><script src="mundos.js"></script>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>
 </body></html>
